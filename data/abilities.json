@@ -1712,7 +1712,7 @@
         "owner": "npc_dota_hero_axe"
     },
     "axe_one_man_army": {
-        "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN",
+        "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI",
         "SpellDispellableType": "SPELL_DISPELLABLE_NO",
         "MaxLevel": "1",
         "IsBreakable": "1",
@@ -5485,7 +5485,7 @@
         "AbilityCastRange": "1000",
         "AbilityCastPoint": "0.2",
         "AbilityCastAnimation": "ACT_DOTA_CAST_ABILITY_4",
-        "AbilityCooldown": "100.0 100.0 100.0",
+        "AbilityCooldown": "80 80 80",
         "AbilityManaCost": "125 250 375",
         "AbilityValues": {
             "duration": "30.0",
@@ -13228,7 +13228,7 @@
         "owner": "npc_dota_hero_largo"
     },
     "largo_encore": {
-        "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN",
+        "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI",
         "MaxLevel": "1",
         "Innate": "1",
         "IsBreakable": "1",
@@ -31658,7 +31658,7 @@
         "owner": "npc_dota_hero_ursa"
     },
     "ursa_maul": {
-        "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
+        "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI | DOTA_ABILITY_BEHAVIOR_HIDDEN",
         "MaxLevel": "1",
         "Innate": "1",
         "IsBreakable": "1",
