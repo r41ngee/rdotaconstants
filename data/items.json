@@ -3816,6 +3816,8 @@
     },
     "item_horn_of_battle_greater": {
         "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE",
+        "Model": "models/props_gameplay/greater_horn/greater_horn.vmdl",
+        "ModelScale": "10",
         "FightRecapLevel": "1",
         "AbilityCastPoint": "0.0",
         "AbilityManaCost": "0",
@@ -7780,7 +7782,7 @@
     },
     "item_roshans_banner": {
         "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE ",
-        "Model": "models/props_gameplay/neutral_box.vmdl",
+        "Model": "models/props_gameplay/roshans_banner_ground/roshans_banner_ground.vmdl",
         "AbilityCastRange": "1200",
         "AbilityCastPoint": "0.0",
         "AbilityCooldown": "1.0",
