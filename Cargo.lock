@@ -77,7 +77,7 @@ dependencies = [
 
 [[package]]
 name = "rdotaconstants"
-version = "0.5.22"
+version = "0.5.23"
 dependencies = [
  "bincode-next",
  "outdir",
