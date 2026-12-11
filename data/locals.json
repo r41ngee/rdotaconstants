@@ -22553,7 +22553,7 @@
     "DOTA_SeasonPass_Rewards_Coming_Soon": "Coming Soon",
     "DOTA_SeasonPass_Rewards_Common": "Common",
     "DOTA_SeasonPass_Rewards_Cosmically_Rare": "Cosmically Rare",
-    "DOTA_SeasonPass_Rewards_Ended": "{g:dota_event_name:event_id} has ended.",
+    "DOTA_SeasonPass_Rewards_Ended": "This season has ended.",
     "DOTA_SeasonPass_Rewards_Expire": "{g:dota_event_name:event_id} Event ends on:",
     "DOTA_SeasonPass_Rewards_ExpireLabel": "Event ends:",
     "DOTA_SeasonPass_Rewards_Expire_Date": "March 30th, 2016",
